@@ -1,1 +1,1 @@
-notes of Java Concurrency in Practice
+Notes of Java Concurrency in Practice
